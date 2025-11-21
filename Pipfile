@@ -5,6 +5,10 @@ name = "pypi"
 
 [packages]
 python-dotenv = "*"
+langchain-openai = "*"
+langchain = "*"
+fastapi = "*"
+uvicorn = "*"
 
 [dev-packages]
 
